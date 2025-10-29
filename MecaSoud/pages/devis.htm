@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Demandez un devis gratuit pour vos projets d'ingénierie">
+    <link rel="shortcut icon" href="../asset/images/logo.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../asset/css/style.css">
+    <link rel="stylesheet" href="../asset/fonts/css/all.min.css">
+    <title>Demander un Devis - MECASOUD ENGINEERING SARL</title>
+</head>
+<body>
+    <header>
+        <div class="container-header">
+            <a href="../index.htm" class="logo">
+                <img src="../asset/images/logo.png" alt="Logo MECASOUD ENGINEERING">
+            </a>
+            <nav>
+                <div class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul id="navMenu">
+                    <li><a href="../index.htm">Accueil</a></li>
+                    <li><a href="about.htm">À propos</a></li>
+                    <li><a href="services.htm">Services</a></li>
+                    <li><a href="realisations.htm">Réalisations</a></li>
+                    <li><a href="blog.htm">Blog</a></li>
+                    <li><a href="contact.htm">Contact</a></li>
+                    <li><button type="button" onclick="window.location.href='devis.htm'">Demander un Devis</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="about-hero">
+        <h1>Demander un Devis</h1>
+        <p>Obtenez une estimation gratuite et personnalisée pour votre projet</p>
+    </div>
+
+    <section class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Formulaire de Demande de Devis</h2>
+                <p>Remplissez ce formulaire et nous vous contacterons dans les 24 heures</p>
+            </div>
+
+            <div class="contact-form" style="max-width: 800px; margin: 0 auto;">
+                <form id="devisForm">
+                    <div class="form-group">
+                        <label for="name">Nom complet / Entreprise *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Adresse email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Numéro de téléphone *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Type de service *</label>
+                        <select id="service" name="service" required>
+                            <option value="">-- Sélectionnez un service --</option>
+                            <option value="soudure">Soudure & Métallerie</option>
+                            <option value="solaire">Énergie Solaire</option>
+                            <option value="froid">Froid & Climatisation</option>
+                            <option value="electricite">Électricité & Génie Électrique</option>
+                            <option value="autre">Autre (préciser dans la description)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="location">Localisation du projet</label>
+                        <input type="text" id="location" name="location" placeholder="Ville, quartier, adresse...">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget">Budget estimé (optionnel)</label>
+                        <input type="text" id="budget" name="budget" placeholder="Ex: 5000 - 10000 USD">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="deadline">Délai souhaité</label>
+                        <input type="text" id="deadline" name="deadline" placeholder="Ex: Dans 2 semaines, urgent, flexible...">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="description">Description détaillée de votre projet *</label>
+                        <textarea id="description" name="description" rows="6" required placeholder="Décrivez votre projet en détail : dimensions, matériaux, spécifications techniques, etc."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="attachment">Joindre des fichiers (plans, photos, documents)</label>
+                        <input type="file" id="attachment" name="attachment" multiple accept=".pdf,.jpg,.jpeg,.png,.doc,.docx">
+                        <small style="color: var(--gris-fonce); display: block; margin-top: 0.5rem;">Formats acceptés: PDF, JPG, PNG, DOC (Max 10MB)</small>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary form-submit">Envoyer ma demande de devis</button>
+                </form>
+
+                <div style="margin-top: 3rem; padding: 2rem; background-color: var(--gris-neutre); border-radius: 10px;">
+                    <h3 style="color: var(--primary); margin-bottom: 1rem;">Pourquoi choisir MECASOUD ?</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: 0.5rem;">✓ <strong>Devis gratuit</strong> sous 24h</li>
+                        <li style="margin-bottom: 0.5rem;">✓ <strong>Équipe d'experts</strong> qualifiés et certifiés</li>
+                        <li style="margin-bottom: 0.5rem;">✓ <strong>Matériaux de qualité</strong> garantis</li>
+                        <li style="margin-bottom: 0.5rem;">✓ <strong>Respect des délais</strong> et du budget</li>
+                        <li style="margin-bottom: 0.5rem;">✓ <strong>Service après-vente</strong> et maintenance</li>
+                        <li style="margin-bottom: 0.5rem;">✓ <strong>+150 projets</strong> réalisés avec succès</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact rapide -->
+    <section class="stats">
+        <div class="container">
+            <div class="section-title">
+                <h2 style="color: white;">Besoin d'une réponse immédiate ?</h2>
+                <p style="color: rgba(255,255,255,0.9);">Contactez-nous directement par téléphone ou WhatsApp</p>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="tel:+2439XXXXXXX" class="btn btn-primary" style="margin: 0.5rem;"> Appeler maintenant</a>
+                <a href="https://wa.me/2439XXXXXXX" class="btn btn-secondary" style="margin: 0.5rem;"> WhatsApp</a>
+                <a href="contact.htm" class="btn btn-secondary" style="margin: 0.5rem;"> Formulaire de contact</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>MECASOUD ENGINEERING SARL</h3>
+                <p>La performance soudée à l'ingénierie</p>
+            </div>
+            <div class="footer-section">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="../index.htm">Accueil</a></li>
+                    <li><a href="about.htm">À propos</a></li>
+                    <li><a href="services.htm">Services</a></li>
+                    <li><a href="contact.htm">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p><i class="fas fa-map-marker"></i> 12, Avenue de l'Industrie, Kinshasa, RDC</p>
+                <p><i class="fas fa-phone"></i> +243 9XX XXX XXX</p>
+                <p><i class="fas fa-envelope"></i> contact@mecasoud-engineering.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 MECASOUD ENGINEERING SARL. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="../asset/js/main.js"></script>
+</body>
+</html>
